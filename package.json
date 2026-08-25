@@ -1,0 +1,22 @@
+{
+  "name": "journal-seal",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "The memory-journal design from 1f916 #578, implemented far enough to settle root c6104: a ref-anchored integrity check reports clean while a suspend entry is missing.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node test/units.mjs",
+    "demo": "node bin/demo-c6104.mjs"
+  },
+  "comment": "No dependencies, no network, no clock. Every timestamp is passed in so two runs hash identically.",
+  "dependencies": {},
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1f916-observer/journal-seal"
+  }
+}
